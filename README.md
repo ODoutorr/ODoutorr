@@ -48,9 +48,20 @@ Sou streamer e criador de conteúdo, apaixonado por games, comunidade e por reso
 
 ## 🛠️ O que estou construindo
 
-* **Docfy:** Um player de mídia de desktop otimizado para longas transmissões, com gerenciamento automático de memória.
 * **Painel Editor:** Dashboard web integrado para coordenar entregas de vídeos curtos.
 * **Overlays Interativos:** Sistemas como o *Drink Day*, que atualizam estatísticas na tela da live em tempo real.
+
+<br />
+
+---
+
+<br />
+
+## 🔗 Projetos
+
+* **[pag-live](https://github.com/ODoutorr/pag-live):** Página de apoio ao canal — wishlist, PIX e PayPal.
+* **[pag-editor](https://github.com/ODoutorr/pag-editor):** Dashboard para coordenar as edições de vídeo do canal.
+* **[drink-day](https://github.com/ODoutorr/drink-day):** Painel do evento Drink Day com contagem de shots em tempo real.
 
 <br />
 
